@@ -1,0 +1,60 @@
+%%VECTOR TABLE%%
+# This is a vector table file.
+# The inputs this vector table was constructed for are listed below
+# from Most Significant Bit to Least Significant Bit:
+# SEL
+# A3
+# A2
+# A1
+# A0
+# The following vector is the active input mask.
+11111
+# Here are the vectors (16 combinations, no repetition):
+00000
+00001
+00010
+00011
+00100
+00101
+00110
+00111
+01000
+01001
+01010
+01011
+01100
+01101
+01110
+01111
+00000
+00001
+00010
+00011
+00100
+00101
+00110
+00111
+01000
+01001
+01010
+01011
+01100
+01101
+01110
+01111
+00000
+00001
+00010
+00011
+00100
+00101
+00110
+00111
+01000
+01001
+01010
+01011
+01100
+01101
+01110
+01111
